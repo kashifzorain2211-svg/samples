@@ -1,0 +1,795 @@
+🟥 Cit0day
+
+┏• Date: 2020
+┣• Lines: 620kk
+┗• Size: 28.1 Gb
+
+📄 Data:
+email:password
+email:hash
+
+
+ℹ️ CIT0DAY was an email-search service for leaked databases; after its shutdown in November 2020, data from 23,000+ hacked sites
+
+🟥 Facebook
+
+┏• Date: 2024
+┣• Lines: 495kk
+┗• Size: 76.7 Gb
+
+📄 Sample:
+17544220586:100000151039047:Jose:Nina:male:Fort Lauderdale, Florida:Ciudad La Paz, La Paz, Bolivia:Single:Friends of Mark Warner:2/2/2024 12:00:00 AM:joseusaantonio@gmail.com:08/29/1974
+
+ℹ️ In April 2024, data on 500+ million Facebook users phone numbers linked to identities; and included limited emails but common personal details.
+
+🟥 HFMultiFerramentas.com.br
+
+┏• Date: 2024
+┣• Lines: 17k
+┗• Size: 3.5 Mb
+
+📄 Sample:
+100000007,"Main Website Main Website Store     Português (Brasil)","Oct 22, 2017 09:25:24 PM","Gilson  mendonço Prado","Gilson  mendonço Prado",209.0000,209.0000,Cancelado,,,,likanofear@hotmail.com,Comum,,,"Gilson  mendonço Prado",,
+
+#Brasil
+
+🟥 LojaDoPonto.com.br
+
+┏• Date: 2024
+┣• Lines: 23k
+┗• Size: 3.3 Mb
+
+📄 Data:
+ID,"Tipo de Pessoa",CPF/CNPJ,CPF/CNPJ,Nome,Email,Grupo,Telefone,CEP,País,Estado,"Cliente Desde"
+
+
+#Brasil
+
+🟥 Lojadresseria.com.br
+
+┏• Date: 2024
+┣• Lines: 4k
+┗• Size: 2 Mb
+
+📄 Data:
+ID,Nome,E-mail,Grupo,Telefone,CEP,País,Estado,"Cliente desde",Website,"E-mail confirmado","Conta criada em","Endereço de Cobrança","Endereço de entrega","Data de Nascimento",CPF/CNPJ,Gênero,Endereço,Cidade,Celular,CPF,Empresa,"Nome de cobrança","Sobrenome de cobrança","Bloqueio de Conta","Customer Auth Token"
+#Brasil
+
+🟥 SuaTransportAdora.com.br
+
+┏• Date: 2024
+┣• Lines: 6k
+┗• Size: 1.8 Mb
+
+📄 Data:
+"id","nome","sobrenome","email","senha","data_nascimento","endereco","bairro","numero","cidade","estado","cep","google_id","facebook_id","foto_perfil","foto_capa","status","tipo_cadastro","cnpj_cpf","razao_social","telefone","newsletter","data_cadastro","usuario_cadastro","criador","administrador","descricao","data_alteracao","estrangeiro","suspeito"
+#Brazil
+
+🟥 Japan-LocalPlace.jp
+
+┏• Date: 2024
+┣• Lines: 839k
+┗• Size: 1.3 Gb
+
+📄 Data:
+client_id,company_form,the_position_where_is_in_a_company_form,company_name,company_name_kana,representativeexcellent_familyname,representativeexcellent_name,representativeexcellent_familyname_furigana,representativeexcellent_name_furigana,company_information_zip_code3_figure,company_information_zip_code4_figure,the_company_information_metropolis_and_districts,company_information_city_and_district_municipalities,a_company_information_town_character_name,company_information_chome_house_number,company_information_building_name,company_information_phone_number,company_information_phone_number2,company_information_phone_number3,establishment_date_year,establishment_date_month,establishment_date_day,full_name_family_name,full_name_name,full_name_family_name_kana,full_name_name_kana,e_mail_address,person_in_charge_information_zip_code3_figure,person_in_charge_information_zip_code4_figure,the_person_in_charge_information_metropolis_and_districts,person_in_charge_information_city_and_district_municipalities,a_person_in_charge_information_town_character_name,person_in_charge_information_chome_house_number,person_in_charge_information_building_name,person_in_charge_information_phone_number,person_in_charge_information_phone_number2,person_in_charge_information_phone_number3,institution_name,institution_name_kana,store_information_institution_information_zip_code3_figure,store_information_institution_information_zip_code4_figure,the_store_information_institution_information_metropolis_and_dis,store_information_institution_information_city_and_district_muni,store_information_institution_information_town_character_name,store_information_institution_information_chome_house_number,store_information_institution_information_building_name,store_information_institution_information_phone_number,store_information_institution_information_phone_number2,store_information_institution_information_phone_number3,store_information_institution_information_fax_number,store_information_institution_information_fa
+_number2,store_information_institution_information_fax_number3,pub_date,store_manage_id,tel1_disp_flg,tel1_notes,tel2_disp_flg,tel2_1,tel2_2,tel2_3,tel2_notes,lat,lon,place_name,pagetitle_disp,pagetitle_img,header_useage,store_fax_notes,store_email01,store_email02,disable_media,product_code,manager_navi_id,manager_navi_password,coverage_sheet_creator,line_id,bot_id,epark_id,epark_takeout_url,comsquare_tel,epark_gourmet_tel,epark_tel,areacode_l,areacode_m,areacode_s,information_decision_flag,information_decision_day,the_update_date_and_time,update_account_id,contents_type,contract_type,usertag,institution_name_yahoo,institution_name_kana_yahoo,place_name_yahoo,dlpo_flag,epark_id2,nihonhouki_id,takken_no,takken_repname,takken_kanrino,invogue_url,resty_url,resty_sitecode,resty_tenpoid,ivcms_flag,gourmenu_flag,gourmenu_optionlang,gourmenu_optionlang2,gourmenu_optionlang3,gourmenu_optionlang4,gourmenu_optionlang5,gourmenu_ipad,gourmenu_corp,gourmenu_from,gourmenu_to,gourmenu_order_flag,lp_template_flag,suspend_flag,domain_flag,domain_name,crystal_plan,amp_unuse_flg,gtm_tag,amp_design_template,amp_design_bg_color,amp_design_txt_color,amp_design_link_img_01,amp_design_link_url_01,amp_design_link_txt_01,amp_design_link_img_02,amp_design_link_url_02,amp_design_link_txt_02,table_name
+﻿
+ℹ️ .sql -> .csv
+
+#Japan
+
+🟥 USA Car Insurance
+
+┏• Date: 2025
+┣• Lines: 683k
+┗• Size: 71 Mb
+
+📄 Data:
+FNAME,MI,LNAME,ADDRESS,CITY,STATE,ZIP,ZIP4,PHONE,AUTO_CLASS,AUTO_MAKE,AUTO_MODEL,AUTO_BODY,AUTO_VIN,GENDER,INCOME
+#USA
+
+🟥 Incars.lviv.ua
+
+┏• Date: 2025
+┣• Lines: 447k
+┗• Size: 53 Mb
+
+#Ukraine
+
+🟥 Kundelik.kz
+
+┏• Date: 2025
+┣• Lines: 2kk
+┗• Size: 412 Mb
+
+📄 Sample:
+1000001059007|Федосеева Виолетта Витальевна|18 февраля|Оксана Анатольевна Роппель|https://static.kundelik.kz/images/avatars/user/a.l.jpg|ДОД ОШ№1 им.П.Исакова (9 В), КГУ "Общеобразовательная школа №1 им.П.Исакова" (9В)|
+#Kazakhstan
+
+🟥 Департамент Здравоохранения Москвы / Moscow Department of Health
+
+┏• Date: 2025
+┣• Lines: 1kk
+┗• Size: 489 Mb
+
+📄 Data:
+ID|Номер полиса ОМС|Временное свидетельство|Контактный с|СНИЛС|Фамилия|Имя|Отчество|Дата рождения|Пол|Номер телефона|Новорожденный|Документ: Тип|Документ: Серия|Документ: Номер|Документ: Дата выдачи|Документ: Кем выдан|Адрес проживания|Адрес проживания: Квартира|Адрес проживания: Административный округ|Адрес проживания: Район|Адрес регистрации: Адрес|Адрес регистрации: Москва|Адрес регистрации: Квартира|Адрес регистрации: Административный округ|Адрес регистрации: Район|Страна/регион прибытия|Аэропорт|Дата прибытия|Место работы/учебы: Наименование|Место работы/учебы: Должность/группа|Место работы/учебы: Фактический адрес|Место работы/учебы: Москва|Место работы/учебы: Офис/|Место работы/учебы: Номер телефона|Медицинская организация|Категория|Отделение|Палата|Наблюдаються ли у пациента симптомы ОРВИ|ФИО врача|Номер истории болезни|Предварительный диагноз|Код МКБ10|Дата заболевания|Лаборатория|CITO|Дата взятия образца|Время взятия образца|Дата отправки образца в лабораторию|Время отправки образца в лабораторию|Должность отбиравшего материал|ФИО отбиравшего материал|Должность доставившего материал|ФИО доставившего материал|Должность принявшего материал|ФИО принявшего материал|Мазок/отделяемое из носоглотки и ротоглотки|Мазок/отделяемое из носоглотки и ротоглотки: Лабораторный номер|Мазок/отделяемое из носоглотки и ротоглотки: Номер|Мокрота|Бронхоальвеолярный лаваж|Аспирит из трахеи|Аутопсийный материал|Коментарий
+#Russia
+
+🟥 MaiConvinto.it
+
+┏• Date: 2025
+┣• Lines: ~2.3k
+┗• Size: 466 Mb
+
+#Italy #sql
+
+🟥 Racv.KineoPlatforms.net
+
+┏• Date: 2025
+┣• Lines: 11k
+┗• Size: 2 Mb
+
+📄 Data:
+ID,Name,Email,Group,Phone,ZIP,Country,State/Province,"Customer Since","Web Site","Confirmed email","Account Created in","Billing Address","Shipping Address","Date of Birth","Tax VAT Number",Gender,"Street Address",City,Fax,"VAT Number",Company,"Billing Firstname","Billing Lastname","Account Lock",Mailchimp
+#Australia
+
+🟥 Электронные мед карты / Electronic Medical Records
+
+┏• Date: 2025
+┣• Lines: 19kk
+┗• Size: 2.9 Gb
+📄 Data:
+Телефон;ФИО;Дата рожденья;СНИЛС;Адрес;email
+#Russia
+
+🟥 NrjMobile.fr
+
+┏• Date: 2024
+┣• Lines: 266k
+┗• Size: 159 Mb
+
+📄 Sample:
+{"id": "131211", "first_name": "Sebastien", "last_name": "ACHARD", "address_street": "56 AV BARTHOLDI", "address_postal_code": "83270", "address_city": "ST CYR SUR MER", "address_country": "France (métropolitaine)", "individual_type": "INDIVIDUAL", "customer_code": "IFRAACHASE001", "title": "MR", "email": "sebmanue83200@hotmail.fr", "phone1": "0672204842", "phone2": "0672204842", "registration_date": "2019-04-18", "iban": "FR7548361065825396709018057", "bic": "CTKFFRIT6UP", "freebox_id": "11b07d7b-d4e1-4c08-a34e-bb17d0904df9", "status": "SUSPENDED", "additional_has_retention_offer": 0, "additional_mobile_loan": 1}
+#France #IBAN
+
+🟥 zoogurman.ua
+
+┏• Date: 2025
+┣• Lines: 52k
+┗• Size: 87 Mb
+
+📄 Sample:
+INSERT INTO 
+oc_customer (customer_id, customer_group_id, store_id, language_id, firstname, lastname, email, telephone, fax, password, salt, cart, wishlist, newsletter, address_id, custom_field, ip, status, safe, token, code, date_added) VALUES ('20296', '1', '0', '1', 'Кристина', 'Калиновская', 'kristina.kalina87@gmail.com', '+38 0733261783', '', '601b3b6fd0c147ea984af9c2d245f3770f849550', '0gAISwuUZ', '', '', '1', '22091', '{"2":"\\u041a\\u043e\\u0442","3":"\\u0421\\u0430\\u043c\\u044b\\u0439 \\u043b\\u044e\\u0431\\u0438\\u043c\\u044b\\u0439","5":"\\u0422\\u043e\\u043c"}', '31.31.127.139', '1', '0', '', '', '2022-01-19 16:31:41');
+#Ukraine #sql
+
+🟥 Calemy.de
+
+┏• Date: 2024
+┣• Lines: 7kk
+┗• Size: 1.1 Gb
+
+📄 Data:
+INSERT INTO 
+users (id, osuver, username, username_safe, ban_datetime, password_md5, salt, email, register_datetime, rank, allowed, latest_activity, silence_end, silence_reason, password_version, privileges, donor_expire, flags, achievements_version, achievements_0, achievements_1, notes, frozen, freezedate, firstloginafterfrozen, bypass_hwid, ban_reason, disabled_comments, country, discord_identity) VALUES
+                                 
+#Germany #sql
+
+🟥 schroeders-imkerladen.de
+
+┏• Date: 2024
+┣• Lines: 4.6k
+┗• Size: 526 Kb
+
+📄 Data:
+ID,Name,E-Mail,Gruppe,Telefon,Postleitzahl,Land,Bundesland,"Kunde seit",Website
+#Germany
+
+🟥 sportstech.de
+
+┏• Date: 2024
+┣• Lines: 44k
+┗• Size: 5.3 Mb
+
+📄 Data:
+ID,Name,Email,Group,Phone,Zip Code,Country,State,Customer since,Website
+#Germany
+
+🟥 zorastore.de
+
+┏• Date: 2024
+┣• Lines: 11k
+┗• Size: 2.4 Mb
+
+📄 Data:
+ID;"Social title";"First name";"Last name";"Email address";Company;Sales;Enabled;Newsletter;"Partner offers";Registration;"Last visit"
+#Germany
+
+🟥 Asu.ru
+
+┏• Date: 2025
+┣• Lines: 9k
+┗• Size: 1.3 Mb
+
+📄 Data:
+id,fio,job,email,access,adress,contact,site_name,user_name,user_pass,send_email,read_alert_mess
+#Russia
+
+🟥 Boulanger.com
+
+┏• Date: 2025
+┣• Lines: 5.3kk
+┗• Size: 465 Mb
+
+📄 Sample:
+"SAINT PAUL ETABLISSEMENT SCOLAIRE SA","attachedintendance@saint-paul-angouleme.fr","+33632067951","09 RUE TAILLEFER","","16000","ANGOULEME","FRA"
+#France
+
+🟥 AutoSur.fr
+
+┏• Date: 2025
+┣• Lines: 10kk
+┗• Size: 3 Gb
+
+📄 Data:
+;id;db_name;centre_id;relance_type_id;relance_template_id;relance_manuelle_id;parent_id;relance_information_id;controle_id;is_prospect;client_id;proprietaire_id;relance_sur;date_relance;date_prochain_controle;date_precedent_controle;type_prochain_controle_id;date_revenu;centre_revenu_id;civilite;civilite_reduite;code_client;nom;adresse;suite;cp;ville;mobile;email;immatriculation;marque;modele;numero_serie;actif;valide;recu;url_agenda_consulte;date_rdv;date_traitement;code_remise;montant_remise;libelle_remise;type_remise;relance_erreur_id;campagne_sms;nombre_sms;created_at;updated_at;type_vehicule_id
+
+ℹ️ In March 2025, AUTOSUR suffered a data breach exposing data on over 10M customers, including personal and vehicle details, though only about 487k unique email addresses were affected.
+#France
+
+🟥 Murfy.fr
+
+┏• Date: 2025
+┣• Lines: 497k
+┗• Size: 3 Gb
+📄 Sample:
+{"address": "None None, None None", "assigned_employees": [], "balance": 0, "category": "workshop_repair", "city": null, "created_at": "2025-10-24T11:48:26.110147Z", "customer_file_tags": [], "email": "", "employee": "", "employee_id": "", "extra_information": null, "file_number": "251024_795271", "firstname": "", "has_cold_appliance": false, "has_payplug_cards": false, "has_valid_stored_cards": false, "has_setup_intent": false, "last_quote_elements": null, "has_multiple_products": false, "hot_status": false, "id": 553347, "is_reopened": false, "lastname": "", "message_to_repairman": null, "name": " ", "phone": "", "postal_code": null, "products": [], "sku_demands": [], "state": 242, "street": null, "street_number": null, "total_paid": 0, "updated_at": "2025-10-24T11:48:26.110160Z", "visits": [], "available_events": ["FINALIZE_TASK", "CLOSE", "PROCESS_DIAGNOSTIC", "BOOK_APPOINTMENT", "BOOK_NEXT_APPOINTMENT_DURING_INTERVENTION", "REPORT_CHECKED", "DEMAND_FULFILLMENT"], "uuid": "5fc5e462-0a14-4747-8b87-390a1f7eab60", "state_name": "En attente de production", "is_after_sales": false, "last_repairman": null, "home_repairs": [], "contractor": null, "offers": []}
+#France
+
+🟥 Symamobile.com
+
+┏• Date: 2025
+┣• Lines: 118k
+┗• Size: 18 Mb
+
+📄 Data:
+msisdn,nom,prenom,email,adresse,code_postal,ville,date_naissance,piece_type,piece_numero,pays,operator_name,date_enregistrement,message
+#France
+
+🟥 SFR OSIRIS
+
+┏• Date: 2025
+┣• Lines: 490k
+┗• Size: 1.9 Gb
+
+📄 Sample:
+{"PRESTATAIRE_ID":"187","PRESTATAIRE_NOM":"CHAUVET","PRESTATAIRE_PRENOM":"JAMES","PRESTATAIRE_RS":"MENESIS","PRESTATAIRE_LIB":"MENESIS","PRESTATAIRE_ADRESSE":"3 rue miriam Makeba ","PRESTATAIRE_SIRET":"823918529","PRESTATAIRE_EMAIL":"menesis.reseaux@gmail.com","PRESTATAIRE_NUM_BUREAU":"0650972547","PRESTATAIRE_NUM_FAX":"-","PRESTATAIRE_NUM_PORTABLE":"0650972547","PRESTATAIRE_CODE_APE":"-","PRESTATAIRE_ENABLED":"0","PRESTATAIRE_VILLE":"Bobigny ","PRESTATAIRE_CODE_POSTAL":"93000","PRESTATAIRE_DEPARTEMENT":"","PRESTATAIRE_NUM_CONTRAT":"","PRESTATAIRE_ACTIVITE":"FTTH|FTTB","INTER_ID":"54184","INTER_DATEIMPORT":"2017-09-12 18:20:13","INTER_DRAPEAU":"","INTER_GROUPEMENT":"","INTER_TYPE_INTER":"RACC","INTER_COMPLEMENT_INFO":"1 Echec (T9)","INTER_DATE_RDV":"2017-09-25","INTER_CRENEAU":"14:00-16:00","INTER_SOCIETE":"SFR","INTER_SECTEUR_ID":"1","INTER_NUM_AS":"2JF3Y2","INTER_TYPE_LOGEMENT":"IMMEUBLE","INTER_NUM_ABONNE":"A5001682","INTER_PRISE_PB":"PFSJAC0100100330000215","INTER_CODE_REGROUPEMENT":"SFR","INTER_COMPETENCES":"","INTER_ETAT_ID":"10","INTER_REGION_ID":"2","INTER_DATE_DERNIERE_MODIF":"2017-09-12 00:00:00","INTER_LAST_UPDATE":"2017-09-25 16:14:05","INTER_ORDRE":"1","INTER_STATUT_ID":"92","INTER_TYPE":"RACC","INTER_PRESTA_ID":"187","INTER_RE_ID":"15","INTER_LOCKED":"0","INTER_LOCK_DATE":"2017-09-25 16:14:06","INTER_US_ID":"1170","INTER_DATE_CLOTURE":"2017-09-25 16:14:05","INTER_IN_MATRICE":"0","INTER_PLAQUE_ID":"15","INTER_CRENEAU_NC":"14:00-16:00","INTER_VERIF_PROCABLE":"0","INTER_COUNT_MODEM":"-1","INTER_OCCLUSUM":"0","INTER_RAMI":"0","INTER_CODE_COMPAGNIE":"03","INTER_TYPE_VOIE":"","INTER_ESCALIER":"","INTER_ETAGE":"0","INTER_PORTE":"","INTER_COMPL_ADRESSE":"","INTER_ACCES_ADRESSE":"","INTER_LOGO":"PAV06","INTER_LOGO2":"1_RACC. AERIEN - ","INTER_EQUIPEMENT":" - 8_LABOX MINI - 7_CARTE MERLIN V2$null$Service à installer$null$6_SF0121_BOUQUET SFR TV STARTER WEB - 8_SF0800_MISE A DISPOSITION LABOX MINI - 7_SF0601_MISE A DISPOSITION MERLIN V2| - 2_FAST3686-V1B$null$Service à installer$null$1_SF0105_NET JUSQU A 100 MEGA - 2_SF3004_FAST3686-V1B|$null$Service à installer$null$3_SF0126_FORF TEL ILLIMITE 1ERE LIGNE IMS|null$null$null$null$null|null$null$null$null$null|null$null$null$null$null|null$null$null$null$null|null$null$null$null$null","INTER_CODE_SECONDAIRE":"","INTER_NOEUD":"S-JAC010-000-01","INTER_TECH_ID":"","INTER_ADRESSE_PB":"RUE DAGUERRE","INTER_SORTIE_PB":"04","INTER_NIT":"50049","INTER_FREQUENCE":"282.000","INTER_HISTORIQUE":"null$null$null$null|null$null$null$null|null$null$null$null|null$null$null$null","INTER_ROP":"[ / / / / ][ / / / / ][ /
+]","INTER_REF_PM":"[ ]","INTER_REF_PTO":"[ ]","INTER_REF_ONT":"[ ]","INTER_CODE_TYPE_INTER":"Da","INTER_CODE_CODE_REGROUP":"SF","INTER_MOTIF_DELAI":"","INTER_CD_RETOUR":"","INTER_CD_FACTSTIT":"","INTER_ENV_ADRESSE":"NOOS","INTER_WS":0,"INTER_WS_RULES":"125,126","INTER_DATE_APPEL":"2017-07-29 15:42:26","INTER_DEBUT":"14:00","INTER_DUREE":"120","INTER_DEBUT_ORIGINE":"14:00","INTER_DUREE_ORIGINE":"120","INTER_ACTIVITE":"FTTB","INTER_FLAG_RACCLONG":"0","INTER_LONGUEUR_RACCLONG":"0","INTER_MULTIPRISE":"0","INTER_GEM":"0","INTER_UNLOCK":"0","INTER_VALIDATION_SMS":"1","INTER_A_SECURISER":"0","INTER_SDR_ID":"1","INTER_REPEAT_TRAITE":"0","INTER_DECHARGE_JYSUIS":"0","INTER_APPEL_HORS_CLIENT":"0","INTER_ARCHIVE":"1","INTER_DECHARGE_CONTROLE_DISTANCE":"0","US_NOM":"BOUTERFAS","US_PRENOM":"IKRAM","INTER_STATUT_LIB":"ECHEC_TERMINE","RE_LIB_OSIRIS":"AUVERGNE","INTER_SECTEUR_LIB":"V3_ClmFerandCapRac","COUNT_ACTIVATION":"0","PLAQUE_LIB":"CIRCET-AUVERGNE","INTER_LOCKED_TIME":"0","INTER_NACELLE_ONLY":false,"MB":false,"BESOIN_BOT":false,"REPRO_FAIT":false,"DERNIER_RACC":"Date non récupérée","GEOLOC":[],"nb_cloture_r3":"0"}
+#France
+
+🟥 Hellowork.com
+
+┏• Date: 2025
+┣• Lines: 2.8kk
+┗• Size: 1.7 Gb
+
+📄 Data:
+firstName;lastName;email;soughtJob;soughtJobFromTracking;qualificationLabel;experience;applicantId;idCandidatXjob;profileId;mobilityDepartements;sectors;cvExtract;contractTypes;hash
+#France
+
+🟥 LojaDoPonto.com.br
+
+┏• Date: 2024
+┣• Lines: 23k
+┗• Size: 3.3 Mb
+
+📄 Data:
+ID,"Tipo de Pessoa",CPF/CNPJ,CPF/CNPJ,Nome,Email,Grupo,Telefone,CEP,País,Estado,"Cliente Desde"
+#Brasil
+
+🟥 partenaires.caf.fr / CAF
+
+┏• Date: 2025
+┣• Lines: 22.4kk
+┗• Size: 15 Gb
+
+📄 Sample:
+{"id":4269,"id_psp":"EGS1-AVWK","nom":"LEFRANC","prenom":"TRISTAN","date_naissance":"1999-04-07T00:00:00.000+02:00","genre":"M","organisme":"CAF","situation":"AAH","allocataire":{"qualite":"MR","prenom":"TRISTAN","nom":"LEFRANC","courriel":"CHRISTELLE.HOUYVET@BBOX.FR","telephone":"0762655148","matricule":"5253520","code_organisme":"768"},"adresse":{"nom_adresse_postale":"MR LEFRANC TRISTAN","voie":" 1133 ROUTE DE SAINT SAIRE","cplt_adresse":"","code_postal":"76440","code_insee":"76678","commune":"SOMMERY","cplt_commune":""},"created_at":"2022-09-01T00:00:00.000+02:00","updated_at":"2022-09-01T00:00:00.000+02:00","a_valider":null,"exercice_id":1,"uuid_doc":null,"refuser":false,"nom_complet":"TRISTAN LEFRANC"}
+ℹ️ json
+#France
+
+🟥 Bouyguestelecom.fr
+
+┏• Date: 2025
+┣• Lines: 6.3kk
+┗• Size: 865 Mb
+
+📄 Sample:
+MAGALIE|VINCENT|16/02/1978|135 RUE COCHARD|69560|STE COLOMBE|0627535983|mag.vincent2025@outlook.fr|FR7630004031880000295994197|BNPAFRPPXXX
+#France #IBAN
+
+🟥 unss.org / Union Nationale du Sport Scolaire
+
+┏• Date: 2025
+┣• Lines: 7.7kk
+┗• Size: 595 Mb
+
+📄 Sample:
+M. BRIERE SAUNIER CHARLIE, 02/02/2006, Aucun mail renseigné, Aucun mail renseigné, 0769198443, Non
+#France
+
+🟥 auto-ici.fr / Auto ICI
+
+┏• Date: 2025
+┣• Lines: 202k
+┗• Size: 94 Mb
+
+📄 Sample:
+{"accounts": [{"account_id": 913112, "account_gender": "Mme", "account_firstname": "Zoé", "account_maidenname": "", "account_lastname": "Ardoise", "account_main": 1, "account_full": ["Ardoise", "Zoe"], "phones": [{"phone_value": "0658412529", "phone_main": 1}], "mails": [{"mail_value": "zo.ardoise@yahoo.fr", "mail_main": 1, "mail_alias": "zo.ardoise", "mail_d....
+
+
+
+
+🟥 ensavoirplus.asso.fr
+
+┏• Date: 2025
+┣• Lines: 80k
+┗• Size: 63 Mb
+
+📄 Sample:
+{"Fichier": "identite_18323.html", "Représentants": [{"Civilité": "Monsieur", "Nom": "paquet", "Prénom": "jean claude", "Fonction": "Président", "Téléphone": "0620753017", "Courriel": "jc.paquet14@orange.fr", "Représentant légal ?": "Oui"}, {"Civilité": "Monsieur", "Nom": "PAQUET", "Prénom": "JEAN", "Fonction": "Président", "Téléphone": "0620753017", "Courriel": "JC.PAQUET14@ORANGE.FR", "Représentant légal ?": "Non"}, {"Civilité": "Monsieur", "Nom": "PAQUET", "Prénom": "JEAN", "Fonction": "Président", "Téléphone": "0620753017", "Courriel": "JC.PAQUET14@ORANGE.FR", "Représentant légal ?": "Non"}], "IBANs": [{"Titulaire du compte": "Tennis club des 3 villages", "Nom de la Banque": "Société générale", "Domiciliation": "strasbourg Hausbergen", "IBAN": "FR7630003023870005024430090", "BIC": "SOGEFRPPXXX"}]}
+ℹ️ json
+
+#France #IBAN
+
+🟥 ants.gouv.fr / Agence Nationale des Titres Sécurisés
+
+┏• Date: 2025
+┣• Lines: 13.1kk
+┗• Size: 3.2 Gb
+
+📄 Sample:
+{"nom": "ZAGWOCKY", "prenom": "LENY", "Complément": "53 avenue de la république", "Voie-rue": "53 avenue de la république", "Lieu-dit": "56700", "Code postal": "HENNEBONT", "Bureau distributeur": "Monsieur", "Civilité": "Masculin", "datenaissance": "01/05/2011", "Phone2": "0620122490", "Phone": "0626148713", "Email": "laureleny56@gmail.com", "champinconnu": "LORIENT", "adresse_complete": "53 avenue de la république"}
+ℹ️ jsonl
+
+#France
+
+🟥 Сybertek.fr
+
+┏• Date: 2025
+┣• Lines: 833k
+┗• Size: 50 Mb
+
+📄 Data:
+id,identite,nom,prenom,titre,contact,tel_domicile,tel_bureau,portable,fax_domicile,emailsite_info_pub,email_newletter,email_suivicommande,email_compta,web,adresse1,adresse2,adresse3,instruction,codepostal,ville,pays,commentaire_magasin,commentaire_administration
+#France
+
+🟥 Sport2000.fr
+
+┏• Date: 2024
+┣• Lines: 4.3kk
+┗• Size: 1.1 Gb
+
+📄 Data:
+prenom;nom;email;civilite;date_naissance;date_creation;adresse;code_postal;ville;numero_mobile;id_mag;nom_magasin;n_carte;membre_livret_sport;avec_enfant;wallet;optin_sms;mobile_valide;optin_email;email_valide;optin_courrier;addresse_valide;montants_credits;solde_points;ca_ttc_12_derniers_mois;nb_tickets_12_derniers_mois;ca_ttc_24_derniers_mois;nb_tickets_24_derniers_mois;ca_ttc_36_derniers_mois;nb_tickets_36_derniers_mois;date_premier_achat;date_dernier_achat;segmentation_rfm;segmentation_comportementale
+#France
+
+🟥 LDLC.com
+
+┏• Date: 2024
+┣• Lines: 1.5kk
+┗• Size: 708 Mb
+
+📄 Sample:
+{"addresses":[{"id":1031,"street":"6 AVENUE RAYMOND DE VEYSSIERE","country":{"id":25,"name":"France (m\u00e9tropolitaine)","code2":"FR","webId":270001,"position":0},"postalCode":"69130","city":"ECULLY","isPrimary":true}],"pickingContacts":[],"id":1031,"type":"INDIVIDUAL","code":"I69CAPOLY1306","legacyCodes":["I69CAPOLY1306"],"webId":"U003514819","civility":"MRS","firstName":"LYDIA","lastName":"CAPORAL","email":"lydia.capo@gmail.com","mobilephone":"0699434561","homephone":"","cegidAccount":"I69CAPOLY1306000","isSubscribedNewsletter":true,"createdAt":"2018-06-12T09:06:45+02:00","vatRegime":"S"}
+
+#France
+
+🟥 Meetic.fr 
+
+┏• Date: 2024
+┣• Lines: 7.1kk
+┗• Size: 2.5 Gb
+
+📄 Sample:
+7509831,20090805,trombi_no,Jean-claude,-clem29-@live.fr,Web,2009-08-07 00:17:33,H,V,France,chef d'entreprise,19790805,30,FR,Noyal-Pontivy,N,300,0,C1E1D9E4,127,Bouleau,51 rue du poireau,.,56920,+33635987456,"","","",F,O,20090806,8,N,81.53.96.179,"","",N,NON,"","","","",Y,14,N,"",net8fr,"","","","","",0,Bleu,Blond,BRETAGNE,192,Sagittaire,Capricorne,84,19790805,"",B,C,"",C,A,G,A,0,"",O,0,0,0,0,0,0,N,""
+#France
+
+🟥 Neiman Marcus
+
+┏• Date: 2024
+┣• Lines: 247kk
+┗• Size: 86 Gb
+
+🟥 GrenobleEcoleDeManagement
+
+┏• Date: 2025
+┣• Lines: 448k
+┗• Size: 1.4 Gb
+
+📄 Sample:
+{"ID de l'abonné;\"Adresse email\";\"Numéro de téléphone portable\";\"Indicatif pays du téléphone\";\"Code réseau du téléphone\";\"Type de bounce\";\"Statut de l'abonnement\";\"Date d'abonnement\";\"Adresse IP d'abonnement\";\"Date Opt-in\";\"Date de désabonnement\";\"Raison du désabonnement\"": "3115;\"adem.bana@grenoble-em.com\";\"\";\"\";\"\";\"Not
+Bounced\";\"Subscribed\";\"2025-02-03 14:06:28\";\" - Manual Import\";\"0000-00-00 00:00:00\";\"0000-00-00 00:00:00\";\"\""}
+
+#France
+
+🟥 BreachForums
+
+┏• Date: 2025
+┣• Lines: 323k
+┗• Size: 642 Mb
+
+📄 Sample:
+INSERT INTO hcclmafd2jnkwmfufmybb_users (uid, username, password, salt, loginkey, email, postnum, threadnum, avatar, avatardimensions, avatartype, usergroup, additionalgroups, displaygroup, usertitle, regdate, lastactive, lastvisit, lastpost, website, icq, skype, google, birthday, birthdayprivacy, signature, allownotices, hideemail, subscriptionmethod, invisible, receivepms, receivefrombuddy, pmnotice, pmnotify, buddyrequestspm, buddyrequestsauto, threadmode, showimages, showvideos, showsigs, showavatars, showquickreply, showredirect, ppp, tpp, daysprune, dateformat, timeformat, timezone, dst, dstcorrection, buddylist, ignorelist, style, away, awaydate, returndate, awayreason, pmfolders, notepad, referrer, referrals, reputation, regip, lastip, language, timeonline, showcodebuttons, totalpms, unreadpms, warningpoints, moderateposts, moderationtime, suspendposting, suspensiontime, suspendsignature, suspendsigtime, coppauser, classicpostbit, loginattempts, loginlockoutexpiry, usernotes, sourceeditor, newpoints, password_algorithm, password_encryption, password_downgraded, myalerts_disabled_alert_types, ougc_awards, ougc_awards_owner, default_tab, showcase_video, socialsites, has_my2fa, pmprune, ougc_awards_preset, pow, postbitbg) VALUES (23,'NOCT','$argon2i$v=19$m=65536,t=4,p=1$L0dOVTd3a25UNEJPajdneg$0KT+fVAEWtLQX9KYWVLnBzpC3fcq/JNsbLGVjAUP2ME','gtA2Ugar','ca759f4f9f2d11976df2515a656ccb39b985248ec25999a3b7','noctazy@gmail.com',3,0,'./uploads/avatars/avatar_23.png?dateline=1686597594','400|400','upload',2,'',0,'',1686075477,1689265769,1688246676,1687098249,'','0','','','','all','',1,0,0,0,1,0,1,0,1,0,'',1,1,1,1,1,1,0,0,0,'0','0','0',0,2,'','',0,0,0,'0','','0$%%$1$%%$2$%%$3$%%$4**','',2,0,0,0x7F000009,0x7F000009,'',29046,1,0,0,0,0,0,0,0,0,0,0,0,7,0,'',0,3.00,'argon2i',0,'','[]','',0,'','','',0,0,0,0,'');
+
+#sql
+
+🟥 dentalastec.it
+
+┏• Date: 2025
+┣• Lines: 8.6k
+┗• Size: 963 Kb
+
+📄 Data:
+"ID -",Nome,Email,Gruppo,Telefono,CAP,Paese,Stato/Provincia,"Customer Activated",Sito
+
+#Italy
+
+🟥 lookathome.it
+
+┏• Date: 2024
+┣• Lines: 87k
+┗• Size: 23 Mb
+
+📄 Data:
+ID,"Purchase Point","Purchase Date","Bill-to Name","Ship-to Name","Grand Total (Base)","Grand Total (Purchased)",Status,"Billing Address","Shipping Address","Shipping Information","Customer Email","Customer Group",Subtotal,"Shipping and Handling","Customer Name","Payment Method","Total Refunded","Allocated sources","Signifyd Guarantee Decision"
+#Italy
+
+🟥 grimaldiricambi.it
+
+┏• Date: 2024
+┣• Lines: 9.2k
+┗• Size: 819 Kb
+
+📄 Data:
+Gruppo,Nome,Email,P.Iva,Telefono,Stato/Provincia,"Cliente dal"
+
+#Italy
+
+🟥 OfficeMegaStore.it
+
+┏• Date: 2025
+┣• Lines: 2.8k
+┗• Size: 343 Kb
+
+📄 Data:
+"Id";"Titolo sociale";"Nome";"Cognome";"Indirizzo email";"Promozione";"Attivato";"Newsletter";"Opt-in";"Registrazione";"Ultima visita";
+
+#Italy
+
+🟥 penelopenapoli.it
+
+┏• Date: 2025
+┣• Lines: 2k
+┗• Size: 182 Kb
+
+📄 Data:
+Id;"Titolo sociale";Nome;Cognome;"Indirizzo email";Azienda;Vendite;Attivato;Newsletter;"Offerte dei partner";Registrazione;"Ultima visita"
+
+#Italy
+
+🟥 TraxNYC
+
+┏• Date: 2025
+┣• Lines: 182k
+┗• Size: 50 Mb
+
+📄 Data:
+order_id,first_name,last_name,email,state,country,order_date,status,sub_total,shipping,tax,total,shipping_address,phone,products
+
+#USA
+
+🟥 Giglio.com
+
+┏• Date: 2025
+┣• Lines: 1kk
+┗• Size: 106 Mb
+
+📄 Sample:
+12574|.|salvatorebiondo@hotmail.com|.|Salvatore BIONDO|.||.|3287538441|.|via e. navarro della miraglia ,5 via Vanni Pu Palermo 90147  IT
+
+#Italy
+
+🟥 Beckett Collectibles 
+
+┏• Date: 2025
+┣• Lines: 1kk
+┗• Size: 103 Mb
+
+📄 Data:
+email,user_id,username,first_name,last_name,phone,business_name,street_1,city,zipcode,customer_type,source
+
+#USA
+
+🟥 moneycontrol.com
+┏• Date: 2024
+┣• Lines: 773k
+┗• Size: 71 Mb
+
+📄 Data:
+user_email,user_pwd,user_country,user_phone,user_mobile,user_pincode,user_dob,user_gender,user_address,user_city,user_state
+
+🟥 Digido.ph
+
+┏• Date: 2024
+┣• Lines: 5.4kk
+┗• Size: 1.3 Gb
+
+📄 Sample:
+2793949,Pompeyo Castillo Galeon,,,639355930136,M,pompeygaleon@yahoo.com,,,,P1581063A,1945-01-28,,,,,,2022-01-05 18:00:00,2022-02-08 08:46:45,robocash,ph,322793949,"11, Galeon St, San Juan, PAOAY, REGION I (ILOCOS REGION), 2902",,
+#Philippines
+
+🟥 Carmax.com
+
+┏• Date: 2026
+┣• Lines: 451k
+┗• Size: 1.7 Gb
+
+📄 Sample:
+{"Name":"Susan B","LastName":"B","FirstName":"Susan","Salutation":null,"MiddleName":null,"Suffix":null,"Type":null,"RecordTypeId":"01215000001UWyJAAW","ParentId":null,"BillingStreet":null,"BillingCity":null,"BillingState":null,"BillingPostalCode":null,"BillingCountry":"United States","BillingStateCode":null,"BillingCountryCode":"US","BillingLatitude":null,"BillingLongitude":null,"BillingGeocodeAccuracy":null,"BillingAddress":{"city":null,"country":"United States","countryCode":"US","geocodeAccuracy":null,"latitude":null,"longitude":null,"postalCode":null,"state":null,"stateCode":null,"street":null},"ShippingStreet":null,"ShippingCity":null,"ShippingState":null,"ShippingPostalCode":null,"ShippingCountry":"United States","ShippingStateCode":null,"ShippingCountryCode":"US","ShippingLatitude":null,"ShippingLongitude":null,"ShippingGeocodeAccuracy":null,"ShippingAddress":{"city":null,"country":"United States","countryCode":"US","geocodeAccuracy":null,"latitude":null,"longitude":null,"postalCode":null,"state":null,"stateCode":null,"street":null},"Phone":"6037211982","Fax":null,"AccountNumber":null,"Website":null,"Sic":null,"Industry":null,"AnnualRevenue":null,"NumberOfEmployees":null,"Ownership":null,"TickerSymbol":null,"Description":null,"Site":null,"CreatedDate":"2024-08-22T22:17:29.000+0000","LastModifiedDate":"2024-11-22T01:03:59.000+0000","SystemModstamp":"2024-11-22T09:34:24.000+0000","LastActivityDate":"2024-08-24","LastViewedDate":null,"LastReferencedDate":null,"SourceSystemIdentifier":null,"IsPartner":false,"IsCustomerPortal":false,"IsPersonAccount":true,"ChannelProgramName":null,"ChannelProgramLevelName":null,"PersonMailingStreet":null,"PersonMailingCity":null,"PersonMailingState":null,"PersonMailingPostalCode":null,"PersonMailingCountry":"United States","PersonMailingStateCode":null,"PersonMailingCountryCode":"US","PersonMailingLatitude":null,"PersonMailingLongitude":null,"PersonMailingGeocodeAccuracy":null,"PersonMailingAddress":{"city":null,"country":"United States","countryCode":"US","geocodeAccuracy":null,"latitude":null,"longitude":null,"postalCode":null,"state":null,"stateCode":null,"street":null},"PersonOtherStreet":null,"PersonOtherCity":null,"PersonOtherState":null,"PersonOtherPostalCode":null,"PersonOtherCountry":"United States","PersonOtherStateCode":null,"PersonOtherCountryCode":"US","PersonOtherLatitude":null,"PersonOtherLongitude":null,"PersonOtherGeocodeAccuracy":null,"PersonOtherAddress":{"city":null,"country":"United States","countryCode":"US","geocodeAccuracy":null,"latitude":null,"longitude":null,"postalCode":null,"state":null,"stateCode":null,"street":null},"PersonMobilePhone":"6037211982","PersonHomePhone":null,"PersonOtherPhone":null,"PersonAssistantPhone":null,"PersonEmail":null,"PersonTitle":null,"PersonDepartment":null,"PersonAssistantName":null,"PersonLeadSource":"Phone","PersonBirthdate":null,"PersonHasOptedOutOfEmail":false,"PersonHasOptedOutOfFax":false,"PersonDoNotCall":false,"PersonLastCURequestDate":null,"PersonLastCUUpdateDate":null,"PersonEmailBouncedReason":null,"PersonEmailBouncedDate":null,"Jigsaw":null,"JigsawCompanyId":null,"AccountSource":"Phone","SicDesc":null,"OperatingHoursId":null,"IsPriorityRecord":false,"Unformatted_Phone":"6037211982","Do_Not_Call_Home":false,"Do_Not_Call_Mobile":false,"Do_Not_Call_Other":false,"Do_Not_Send_Ready_To_Talk_texts":false,"Customer_Risk_Formula":true,"Customer_Risk_Level":null,"PersonMailingAddressCounty":null,"PersonOtherAddressCounty":null,"Document_Center_Customer_ID":null,"Auto_Tex
+_Reminder_Consent_RequestDate":null,"Auto_Text_Reminder_Consent_ResponseDate":"2024-08-23T21:27:53.000+0000","Auto_Text_Reminder_Consent_Response":"Opt Out","Auto_Text_Reminder_ModifiedBy":"0056R00000CXAX5QAP","Do_Not_Send_Automated_Text_Reminders":true,"My_KMX_Id":"17726a2c-3cc2-4fe3-9ca0-b1a2b5621386","CRM_Text_Number":"a0Q6R00000TqjstUAB"}
+#USA
+
+🟥 SoundCloud.com
+
+┏• Date: 2026
+┣• Lines: 29.8kk
+┗• Size: 31 Gb
+
+📄 Sample:
+{"avatar_url":"https://i1.sndcdn.com/avatars-000492896898-tq1bpc-large.jpg","badges":{"creator_mid_tier":false,"pro":false,"pro_unlimited":false,"verified":false},"city":null,"comments_count":0,"country_code":null,"created_at":"2014-09-23T21:35:06Z","creator_subscription":{"product":{"id":"free"}},"creator_subscriptions":[{"product":{"id":"free"}}],"date_of_birth":null,"description":null,"email":"cleberoliveira18@hotmail.com","first_name":"","followers_count":0,"followings_count":0,"full_name":"","groups_count":0,"id":114895194,"kind":"user","last_modified":"2018-08-21T18:15:35Z","last_name":"","likes_count":3,"permalink":"user170781389","permalink_url":"https://soundcloud.com/user170781389","playlist_count":1,"playlist_likes_count":1,"reposts_count":null,"station_permalink":"artist-stations:114895194","station_urn":"soundcloud:system-playlists:artist-stations:114895194","track_count":0,"uri":"https://api.soundcloud.com/users/soundcloud%3Ausers%3A114895194","urn":"soundcloud:users:114895194","username":"user170781389","verified":false,"visuals":null}
+
+ℹ️ SoundCloud experienced a data breach in late 2025 affecting around 20% of users, where attackers accessed an ancillary service dashboard
+
+🟥 CrunchBase.com
+
+┏• Date: 2026
+┣• Lines: ~2kk
+┗• Size: 2.5 Gb
+
+🟥 Betterment.com
+
+┏• Date: 2026
+┣• Lines: ~4.5kk
+┗• Size: 4.8 Gb
+
+🟥 edmunds.com
+
+┏• Date: 2026
+┣• Lines: ~33kk
+┗• Size: Idk, a lot
+
+ℹ️ Theres a 192 Gb file with twilio messages log and also other files + db
+
+🟥 panerabread.com
+
+┏• Date: 2026
+┣• Lines: ~14kk
+┗• Size: 5.9 Gb
+
+🟥 Match Group
+
+┏• Date: 2026
+┣• Lines: 10kk
+┗• Size: 6.1 Gb
+
+🟥 Omni Hotels
+
+┏• Date: 2024
+┣• Lines: 5.2kk
+┗• Size: 455 Mb
+
+🟥 VietnamAirlines
+
+┏• Date: 2025
+┣• Lines: 23kk
+┗• Size: 63 Gb
+
+#Vietnam
+
+🟥 Qantas Airlines
+
+┏• Date: 2025
+┣• Lines: 11kk 
+┗• Size: 153 Gb
+
+#Australia
+
+🟥 FUJIFILM
+
+┏• Date: 2025
+┣• Lines: 224k
+┗• Size: 157 Mb
+
+📄 Data:
+"_","Id","IsDeleted","MasterRecordId","Name","Type","RecordTypeId","ParentId","BillingAddress","BillingAddress.city","BillingAddress.country","BillingAddress.geocodeAccuracy","BillingAddress.latitude","BillingAddress.longitude","BillingAddress.postalCode","BillingAddress.state","BillingAddress.street","ShippingAddress","Phone","Fax","Website","PhotoUrl","Industry","AnnualRevenue","NumberOfEmployees","Description","OwnerId","CreatedDate","CreatedById","LastModifiedDate","LastModifiedById","SystemModstamp","LastActivityDate","LastViewedDate","LastReferencedDate","IsCustomerPortal","Jigsaw","JigsawCompanyId","AccountSource","SicDesc","ConnectionReceivedId","ConnectionSentId","IsPriorityRecord","Customer_Indexedc","Customer_Satisfactionc","Outstandingsc","Priority_and_Satisfactionc","Outstandingc","Emailc","Customer_Codec","Account_IDc","bofcBOFC_ACC_Namec","SH1c","Account_ID_SH1c","ShippingAddress.city","ShippingAddress.country","ShippingAddress.geocodeAccuracy","ShippingAddress.latitude","ShippingAddress.longitude","ShippingAddress.postalCode","ShippingAddress.state","ShippingAddress.street"
+
+#Japan
+
+🟥 Engie
+
+┏• D
+ate: 2025
+┣• Lines: 537k
+┗• Size: 2.4 Gb
+
+🟥 Albertsons 
+
+┏• Date: 2025
+┣• Lines: 672k
+┗• Size: 2 Gb
+
+🟥 Upenn.edu
+
+┏• Date: 2026
+┣• Lines: 3.5kk
+┗• Size: 2.1 Gb
+
+#USA
+
+🟥 substack
+
+┏• Date: 2025
+┣• Lines: 697k
+┗• Size: 245 Mb
+
+#USA
+
+🟥 Harvard.edu
+
+┏• Date: 2026
+┣• Lines: 1.7kk
+┗• Size: 4 Gb
+
+#USA
+
+🟥 Призывники
+
+┏• Date: 2025
+┣• Lines: 266k
+┗• Size: 84 Mb
+
+#Russia
+
+🟥 ViewCaller
+
+┏• Date: 2025
+┣• Lines: 6.8kk
+┗• Size: 1.1 Gb
+
+#Russia
+
+🟥 pochta.ru
+
+┏• Date: 2026
+┣• Lines: 3.7kk
+┗• Size: 665 Mb
+
+#Russia
+
+🟥 trudvsem.ru
+
+┏• Date: 2026
+┣• Lines: 387k
+┗• Size: 73 Mb
+📄 Data:
+surname|name|patronymic|position|salary|city|education|schedule|phone|email|birthdate|skills|experience|employment_type
+#Russia
+
+🟥 delta.ru
+
+┏• Date: 2026
+┣• Lines: 1.2kk
+┗• Size: 465 Mb
+
+#Russia
+
+🟥 onlineskills.ru
+
+┏• Date: 2026
+┣• Lines: 506k
+┗• Size: 914 Mb
+
+📄 Data:
+ID,Дата изменения,Комиссия,GetCourse Pay: Статус рассрочки,Статус изменен,Имя клиента,Бесплатный,Статус клиента,Статус подписки клиента,Страна,Задачи,Клиент: дата регистрации,Клиент: адрес,Клиент: дата последней активности,Клиент: давность последней активности,Клиент: давность регистрации,Комментарий к клиенту,Город,Клиент: денег принес,Клиент: оплачено заказов,Причина отказа,Сумма оплаты,Оплачен,Заработано,Оплачено,№,Фото,Клиент,Дата создания,Состав заказа,Email клиента,Телефон,Статус,Стоимость,Партнер,Менеджер,Теги,ЦА,Финансовая возможность,Уровень вовлеченности,Сегмент,crm_id,количество_платежей,сумма_платежа,дата_2_платежа,дата_3_платежа,дата_4_платежа,Причина отказа,monitor_utm_source,monitor_utm_medium,monitor_utm_campaign,monitor_utm_content,monitor_utm_term,id,deal_ym_clientid,utm_medium,utm_campaign,sb_id,Комментарий для выгрузки
+
+#Russia
+
+🟥 1cont.ru
+
+┏• Date: 2026
+┣• Lines: 3.4kk
+┗• Size: 1 Gb
+
+📄Data:
+inn | org_name | ceo | address | phone | email
+
+#Russia
+
+🟥 info-hit.ru
+
+┏• Date: 2026
+┣• Lines: 1.4kk
+┗• Size: 87 Mb
+
+📄 Sample:
+Троицкая;Алиса;79203401651;alisontroitskaya91@inbox.ru;Финансы
+
+#Russia
+
+🟥 tenchat.ru
+
+┏• Date: 2026
+┣• Lines: 1.2kk
+┗• Size: 209 Mb
+
+📄 Data:
+"source_id","fio","bdate","phone","email","inn","address","job_title","company","gender","instagram_username","tenchat_username","tenchat_id","subscribers_count","description","work_status","education","photo"
+
+#Russia
+
+🟥 RestoreCord
+
+┏• Date: 2024
+┣• Lines: 842k
+┗• Size: 64 Mb
+
+📄 Data:
+no,discordid,discordname,ipaddress,date
+
+#Discord
+
+🟥 mctiers.com (scrape)
+
+┏• Date: 2026
+┣• Lines: 110k
+┗• Size: 14 Mb
+
+📄 Sample:
+{"uuid": "7b333d2f-0a08-49d1-bb27-1a01af2e22a2", "name": "ceeew", "region": "NA", "points": 104, "discord_id": "827292104920662097"}
+
+🟥 Stiga.com
+
+┏• Date: 2024 
+┣• Lines: 56k
+┗• Size: 22 Mb
+
+📄 Data:
+ID,"Purchase Point","Purchase Date","Bill-to Name","Ship-to Name","Grand Total (Base)","Grand Total (Purchased)",Status,"Billing Address","Shipping Address","Shipping Information","Customer Email","Customer Group",Subtotal,"Shipping and Handling","Customer Name","Payment Method","Total Refunded","Refunded to Store Credit","Allocated sources","Pickup Location Code","Purchase Order Number","Coupon Code","Order Tax","Order Comments","Shipping Method","Subtotal (Base)","Total Due","Total Paid","Subtotal (Purchased)",Weight,"Total Qty Ordered",Rate,"G.T. - Tax","Tracking Number",Fax,Region,Postcode,City,Company,Telephone,Country,Fax,Region,Postcode,City,Company,Telephone,Country,"Product Details","Items Sku",UA/GA4,"Braintree Transaction Source","Delivery Date",Returns,"Dealer Code","Order Type","Order Channel","Sap Invoice","Is Moto"
+
+#Italy
+
+🟥 Telmex.com
+
+┏• Date: 2025
+┣• Lines: 1.3kk
+┗• Size: 135 Mb
+
+📄 Sample:
+Jorge Cazares - 8442564685 - yaslosa@gmail.com - 189.156.71.39 - 8444159427
+
+#Mexico
+
+🟥 Canada Goose
+
+┏• Date: 2026
+┣• Lines: 920k
+┗• Size: 1.6 Gb
+
+📄 Sample:
+{"checkout_id":"CGGB_A00781121","cancel_reason":"","cancelled_at":"","cart_token":"4lUsSYe3PR9WyGW0VWFdvywYcF2CuDgjmlQ=","closed_at":"","created_at":"2021-06-19T08:55:03+0000","currency":"GBP","email":"Hamzahsaj7@gmail.com","gateway":"ADYEN_CREDIT_3DS","id":"CGGB_A00781121","total_discounts":"0.00","total_price":"450.00","updated_at":"2021-06-19T08:55:39+0000","browser_ip":"94.10.119.51","source":"web","discount_codes":[],"line_items":[{"title":"PBI Freestyle Gilet","price":"450","product_id":"4154MPB","quantity":"1","category":"shop-mens-vests","sku":"628343084978"}],"shipping_lines":[{"code":"EXPRESS","price":"0","title":"Express"}],"client_details":{"accept_language":"en_GB","user_agent":"Mozilla/5.0 (iPhone; CPU iPhone OS 14_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.1.1 Mobile/15E148
+Safari/604.1"},"payment_details":[{"avs_result_code":"","credit_card_bin":"475110","credit_card_company":"Visa","credit_card_number":"****6667","cvv_result_code":"null","authorization_error":{"created_at":"2021-06-19T08:55:03+0000","error_code":"Refused","message":"Refused"}}],"billing_address":{"address1":"14 Valencia Way North","address2":"","city":"Newtownards","company":"null","country_code":"GB","first_name":"Hamzah","last_name":"Sajid","name":"Hamzah Sajid","phone":"07747 964087","province_code":"null","zip":"BT23 4BQ"},"shipping_address":{"address1":"14 Valencia Way North","address2":"","city":"Newtownards","company":"null","country_code":"GB","first_name":"Hamzah","last_name":"Sajid","name":"Hamzah Sajid","phone":"07747 964087","province_code":"null","zip":"BT23 4BQ"},"customer":{"created_at":"","email":"Hamzahsaj7@gmail.com","first_name":"Hamzah","id":"CGCA_03726072","last_name":"Sajid","note":"","orders_count":"","verified_email":"false"}}
+
+#USA
